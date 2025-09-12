@@ -1,0 +1,453 @@
+MC test
+
+Mean error: 0.08943874388933182 Var error: 0.00027096961275674403
+
+MCLS
+
+Legendre basis of degree < 2
+MCLS with 1 samples for MC part.
+Mean error: 0.5312767 Var error: 0.05558244
+MCLS with 334 samples for MC part.
+Mean error: 0.08688167 Var error: 0.00012130257
+MCLS with 667 samples for MC part.
+Mean error: 0.08796569 Var error: 0.00039680215
+MCLS with 999 samples for MC part.
+Mean error: 0.097677045 Var error: 0.00013153974
+MCLS with 1332 samples for MC part.
+Mean error: 0.08812571 Var error: 0.00017956864 
+MCLS with 1665 samples for MC part.
+Mean error: 0.08672794 Var error: 0.00012568406
+MCLS with 1998 samples for MC part.
+Mean error: 0.096096516 Var error: 0.000119972094
+MCLS with 2330 samples for MC part.
+Mean error: 0.0901321 Var error: 0.00019687915
+MCLS with 2663 samples for MC part.
+Mean error: 0.0924434 Var error: 8.8849345e-05
+MCLS with 2996 samples for MC part.
+Mean error: 1.1181012 Var error: 0.33959562
+
+Legendre basis of degree < 8
+MCLS with 1 samples for MC part:
+Mean error: 0.21873727440834045 Var error: 0.005148600786924362
+MCLS with 327 samples for MC part:
+Mean error: 0.09484121948480606 Var error: 0.00011355563765391707
+MCLS with 653 samples for MC part:
+Mean error: 0.09413955360651016 Var error: 0.00015963752230163664
+MCLS with 979 samples for MC part:
+Mean error: 0.0940205305814743 Var error: 0.0001833051937865093
+MCLS with 1305 samples for MC part:
+Mean error: 0.0911443755030632 Var error: 0.00015374722715932876
+MCLS with 1632 samples for MC part:
+Mean error: 0.08599792420864105 Var error: 0.0004496638721320778
+MCLS with 1958 samples for MC part:
+Mean error: 0.08812441676855087 Var error: 4.870434713666327e-05
+MCLS with 2284 samples for MC part:
+Mean error: 0.08780623972415924 Var error: 0.00022826487838756293
+MCLS with 2610 samples for MC part:
+Mean error: 0.0848580002784729 Var error: 0.00011278450256213546
+MCLS with 2936 samples for MC part:
+Mean error: 0.4574093520641327 Var error: 0.0209960974752903
+
+Legendre basis of degree < 14
+MCLS with 1 samples for MC part:
+Mean error: 0.11765589565038681 Var error: 0.00041277604759670794
+MCLS with 312 samples for MC part:
+Mean error: 0.08818506449460983 Var error: 3.777526944759302e-05
+MCLS with 624 samples for MC part:
+Mean error: 0.09233489632606506 Var error: 0.00012517976574599743
+MCLS with 935 samples for MC part:
+Mean error: 0.09168102592229843 Var error: 0.00017212878447026014
+MCLS with 1247 samples for MC part:
+Mean error: 0.0952145978808403 Var error: 5.2815415983786806e-05
+MCLS with 1558 samples for MC part:
+Mean error: 0.09119388461112976 Var error: 0.0001485739485360682
+MCLS with 1870 samples for MC part:
+Mean error: 0.09249673038721085 Var error: 8.910101314540952e-05
+MCLS with 2181 samples for MC part:
+Mean error: 0.29705193638801575 Var error: 0.06203961372375488
+MCLS with 2493 samples for MC part:
+Mean error: 0.08623214066028595 Var error: 0.0003590430424083024
+MCLS with 2804 samples for MC part:
+Mean error: 0.46824899315834045 Var error: 0.031221961602568626
+
+Legendre basis of degree < 19
+MCLS with 1 samples for MC part:
+Mean error: 0.09641291946172714 Var error: 0.0013691299827769399
+MCLS with 294 samples for MC part:
+Mean error: 0.09775293618440628 Var error: 0.000264497211901471
+MCLS with 587 samples for MC part:
+Mean error: 0.09031078964471817 Var error: 0.00014489916793536395
+MCLS with 880 samples for MC part:
+Mean error: 0.08555901795625687 Var error: 9.881896403385326e-05
+MCLS with 1173 samples for MC part:
+Mean error: 0.09707613289356232 Var error: 0.00011156799882883206
+MCLS with 1467 samples for MC part:
+Mean error: 0.10048636049032211 Var error: 0.00018234546587336808
+MCLS with 1760 samples for MC part:
+Mean error: 0.08803429454565048 Var error: 0.0004188179154880345
+MCLS with 2053 samples for MC part:
+Mean error: 0.11307018250226974 Var error: 0.0004398300952743739
+MCLS with 2346 samples for MC part:
+Mean error: 0.5798247456550598 Var error: 0.17371097207069397
+MCLS with 2639 samples for MC part:
+Mean error: 0.542124330997467 Var error: 0.12799541652202606
+
+Legendre basis of degree < 25
+MCLS with 1 samples for MC part:
+Mean error: 0.12193439155817032 Var error: 0.004114427603781223
+MCLS with 265 samples for MC part:
+Mean error: 0.10392701625823975 Var error: 0.0003739329404197633
+MCLS with 529 samples for MC part:
+Mean error: 0.10102591663599014 Var error: 0.00010077490151161328
+MCLS with 792 samples for MC part:
+Mean error: 0.10411026328802109 Var error: 0.0003431917284615338
+MCLS with 1056 samples for MC part:
+Mean error: 0.10510420054197311 Var error: 0.0004295387479942292
+MCLS with 1320 samples for MC part:
+Mean error: 0.16362769901752472 Var error: 0.030366679653525352
+MCLS with 1584 samples for MC part:
+Mean error: 0.17215797305107117 Var error: 0.007012291345745325
+MCLS with 1847 samples for MC part:
+Mean error: 1.2011849880218506 Var error: 0.7597312331199646
+MCLS with 2111 samples for MC part:
+Mean error: 1.89244544506073 Var error: 1.556767225265503
+MCLS with 2375 samples for MC part:
+Mean error: 0.4447617530822754 Var error: 0.03174417093396187
+
+
+Legendre basis of degree < 31
+MCLS with 1 samples for MC part:
+Mean error: 0.8582019209861755 Var error: 0.6384088397026062
+MCLS with 227 samples for MC part:
+Mean error: 0.282341331243515 Var error: 0.030180180445313454
+MCLS with 454 samples for MC part:
+Mean error: 0.33923956751823425 Var error: 0.07253379374742508
+MCLS with 680 samples for MC part:
+Mean error: 0.7845873832702637 Var error: 0.3899744153022766
+MCLS with 907 samples for MC part:
+Mean error: 1.0814456939697266 Var error: 1.1433721780776978
+MCLS with 1133 samples for MC part:
+Mean error: 0.282341331243515 Var error: 0.030180180445313454
+MCLS with 1360 samples for MC part:
+Mean error: 0.6212890148162842 Var error: 0.11057436466217041
+MCLS with 1586 samples for MC part:
+Mean error: 2.0499417781829834 Var error: 5.872743129730225
+MCLS with 1813 samples for MC part:
+Mean error: 0.8564707040786743 Var error: 0.48792582750320435
+MCLS with 2039 samples for MC part:
+Mean error: 0.39180487394332886 Var error: 0.011699443683028221
+
+Legendre basis of degree < 37
+MCLS with 1 samples for MC part:
+Mean error: 1.4863277673721313 Var error: 1.5292253494262695
+MCLS with 182 samples for MC part:
+Mean error: 1.4161252975463867 Var error: 0.31313806772232056
+MCLS with 363 samples for MC part:
+Mean error: 1.3671880960464478 Var error: 1.0080316066741943
+MCLS with 544 samples for MC part:
+Mean error: 0.7578657269477844 Var error: 0.17348067462444305
+MCLS with 725 samples for MC part:
+Mean error: 1.6986740827560425 Var error: 1.516202688217163
+MCLS with 907 samples for MC part:
+Mean error: 1.1914873123168945 Var error: 1.0789973735809326
+MCLS with 1088 samples for MC part:
+Mean error: 0.6733818054199219 Var error: 0.1460655778646469
+MCLS with 1269 samples for MC part:
+Mean error: 0.9250308275222778 Var error: 1.2914737462997437
+MCLS with 1450 samples for MC part:
+Mean error: 0.36117568612098694 Var error: 0.001430146279744804
+MCLS with 1631 samples for MC part:
+Mean error: 0.6829712986946106 Var error: 0.5318502187728882
+
+Legendre basis of degree < 42
+MCLS with 1 samples for MC part:
+Mean error: 0.8033739924430847 Var error: 0.6213271617889404
+MCLS with 138 samples for MC part:
+Mean error: 1.5559991598129272 Var error: 1.2780330181121826
+MCLS with 275 samples for MC part:
+Mean error: 1.6227461099624634 Var error: 2.0794126987457275
+MCLS with 413 samples for MC part:
+Mean error: 0.7375361323356628 Var error: 0.4782664477825165
+MCLS with 550 samples for MC part:
+Mean error: 0.6917480230331421 Var error: 0.47841382026672363
+MCLS with 687 samples for MC part:
+Mean error: 0.6715899109840393 Var error: 0.3940204381942749
+MCLS with 824 samples for MC part:
+Mean error: 0.4236474931240082 Var error: 0.02431887947022915
+MCLS with 962 samples for MC part:
+Mean error: 0.3892943561077118 Var error: 0.001905290293507278
+MCLS with 1099 samples for MC part:
+Mean error: 0.39908072352409363 Var error: 0.003433411940932274
+MCLS with 1236 samples for MC part:
+Mean error: 0.5222050547599792 Var error: 0.07716500014066696
+
+Legendre basis of degree < 48
+MCLS with 1 samples for MC part:
+Mean error: 0.5180484652519226 Var error: 0.12830325961112976
+MCLS with 78 samples for MC part:
+Mean error: 0.42554017901420593 Var error: 0.003978520166128874
+MCLS with 155 samples for MC part:
+Mean error: 0.37349817156791687 Var error: 0.0016273692017421126
+MCLS with 233 samples for MC part:
+Mean error: 0.35163500905036926 Var error: 0.0011350625427439809
+MCLS with 310 samples for MC part:
+Mean error: 0.38786181807518005 Var error: 0.001960010966286063
+MCLS with 387 samples for MC part:
+Mean error: 0.4522058069705963 Var error: 0.04910624027252197
+MCLS with 464 samples for MC part:
+Mean error: 0.3599424362182617 Var error: 0.0014561915304511786
+MCLS with 542 samples for MC part:
+Mean error: 0.3564307689666748 Var error: 0.0012313983170315623
+MCLS with 619 samples for MC part:
+Mean error: 0.5800173878669739 Var error: 0.29315701127052307
+MCLS with 696 samples for MC part:
+Mean error: 0.416170209646225 Var error: 0.013782667927443981
+
+Legendre basis of degree < 54
+MCLS with 1 samples for MC part:
+Mean error: 0.46234098076820374 Var error: 0.028086114674806595
+MCLS with 10 samples for MC part:
+Mean error: 0.41504597663879395 Var error: 0.03290749341249466
+MCLS with 19 samples for MC part:
+Mean error: 0.3887801468372345 Var error: 0.0011266508372500539
+MCLS with 29 samples for MC part:
+Mean error: 0.4325321316719055 Var error: 0.040291283279657364
+MCLS with 38 samples for MC part:
+Mean error: 0.44703254103660583 Var error: 0.06645312160253525
+MCLS with 47 samples for MC part:
+Mean error: 0.5262046456336975 Var error: 0.07091595232486725
+MCLS with 56 samples for MC part:
+Mean error: 0.5476672053337097 Var error: 0.17808710038661957
+MCLS with 66 samples for MC part:
+Mean error: 0.37144824862480164 Var error: 0.0005586502375081182
+MCLS with 75 samples for MC part:
+Mean error: 0.3888644278049469 Var error: 0.0063512870110571384
+MCLS with 84 samples for MC part:
+Mean error: 0.41505202651023865 Var error: 0.008178428746759892
+
+MCLSo
+
+Legendre basis of degree < 2
+MCLSo with 1 samples for MC part:
+Mean error: 0.4848145544528961 Var error: 0.11696869134902954
+MCLSo with 334 samples for MC part:
+Mean error: 0.09912662953138351 Var error: 0.00013903620128985494
+MCLSo with 667 samples for MC part:
+Mean error: 0.09342221170663834 Var error: 5.580037395702675e-05
+MCLSo with 999 samples for MC part:
+Mean error: 0.09016634523868561 Var error: 0.00023044638510327786
+MCLSo with 1332 samples for MC part:
+Mean error: 0.09705030173063278 Var error: 8.017649815883487e-05
+MCLSo with 1665 samples for MC part:
+Mean error: 0.08247364312410355 Var error: 0.00023214104294311255
+MCLSo with 1998 samples for MC part:
+Mean error: 0.08962864428758621 Var error: 0.00012331883772276342
+MCLSo with 2330 samples for MC part:
+Mean error: 0.09447364509105682 Var error: 0.0001969715376617387
+MCLSo with 2663 samples for MC part:
+Mean error: 0.08740901201963425 Var error: 0.00030263836379162967
+MCLSo with 2996 samples for MC part:
+Mean error: 0.9977371096611023 Var error: 0.3444644510746002
+
+Legendre basis of degree < 8
+MCLSo with 1 samples for MC part:
+Mean error: 0.30483418703079224 Var error: 0.007535506039857864
+MCLSo with 327 samples for MC part:
+Mean error: 0.09303770214319229 Var error: 0.0001498369238106534
+MCLSo with 653 samples for MC part:
+Mean error: 0.09620600193738937 Var error: 0.00022806385823059827
+MCLSo with 979 samples for MC part:
+Mean error: 0.09284532070159912 Var error: 0.00012048592179780826
+MCLSo with 1305 samples for MC part:
+Mean error: 0.10188007354736328 Var error: 0.0003627912956289947
+MCLSo with 1632 samples for MC part:
+Mean error: 0.093455471098423 Var error: 4.450713095138781e-05
+MCLSo with 1958 samples for MC part:
+Mean error: 0.088997982442379 Var error: 0.00015085600898601115
+MCLSo with 2284 samples for MC part:
+Mean error: 0.09483669698238373 Var error: 0.0002499692782294005
+MCLSo with 2610 samples for MC part:
+Mean error: 0.09232892096042633 Var error: 0.0003897441492881626
+MCLSo with 2936 samples for MC part:
+Mean error: 1.8495464324951172 Var error: 3.4359993934631348
+
+Legendre basis of degree < 14
+MCLSo with 1 samples for MC part:
+Mean error: 0.15461592376232147 Var error: 0.005302936304360628
+MCLSo with 312 samples for MC part:
+Mean error: 0.0946810394525528 Var error: 0.00019579858053475618
+MCLSo with 624 samples for MC part:
+Mean error: 0.09664051979780197 Var error: 0.00019101329962722957
+MCLSo with 935 samples for MC part:
+Mean error: 0.09094779938459396 Var error: 0.00011393705062801018
+MCLSo with 1247 samples for MC part:
+Mean error: 0.096079520881176 Var error: 0.00025201504467986524
+MCLSo with 1558 samples for MC part:
+Mean error: 0.09102463722229004 Var error: 0.000372693088138476
+MCLSo with 1870 samples for MC part:
+Mean error: 0.09260143339633942 Var error: 0.0003947792574763298
+MCLSo with 2181 samples for MC part:
+Mean error: 0.11120962351560593 Var error: 0.0008793320739641786
+MCLSo with 2493 samples for MC part:
+Mean error: 1.0696855783462524 Var error: 0.6059141159057617
+MCLSo with 2804 samples for MC part:
+Mean error: 1.8433449268341064 Var error: 6.172738552093506
+
+Legendre basis of degree < 19
+MCLSo with 1 samples for MC part:
+Mean error: 0.4471212923526764 Var error: 0.18298505246639252
+MCLSo with 294 samples for MC part:
+Mean error: 0.09930342435836792 Var error: 0.000346858287230134
+MCLSo with 587 samples for MC part:
+Mean error: 0.09900081157684326 Var error: 0.00022461482149083167
+MCLSo with 880 samples for MC part:
+Mean error: 0.10143132507801056 Var error: 0.00021696323528885841
+MCLSo with 1173 samples for MC part:
+Mean error: 0.0942356288433075 Var error: 0.0004114443145226687
+MCLSo with 1467 samples for MC part:
+Mean error: 0.09659653902053833 Var error: 0.0005238443263806403
+MCLSo with 1760 samples for MC part:
+Mean error: 0.12440010160207748 Var error: 0.0014677365543320775
+MCLSo with 2053 samples for MC part:
+Mean error: 0.9256899952888489 Var error: 0.5476731061935425
+MCLSo with 2346 samples for MC part:
+Mean error: 1.458330512046814 Var error: 1.1506950855255127
+MCLSo with 2639 samples for MC part:
+Mean error: 1.5149873495101929 Var error: 1.872083306312561
+
+Legendre basis of degree < 25
+MCLSo with 1 samples for MC part:
+Mean error: 1.0263758897781372 Var error: 0.5081223845481873
+MCLSo with 265 samples for MC part:
+Mean error: 0.09921737760305405 Var error: 0.0010079293278977275
+MCLSo with 529 samples for MC part:
+Mean error: 0.15212605893611908 Var error: 0.0038285094778984785
+MCLSo with 792 samples for MC part:
+Mean error: 0.10832276195287704 Var error: 0.00043455587001517415
+MCLSo with 1056 samples for MC part:
+Mean error: 0.11631052941083908 Var error: 0.00023314685677178204
+MCLSo with 1320 samples for MC part:
+Mean error: 0.8461565375328064 Var error: 0.52938312292099
+MCLSo with 1584 samples for MC part:
+Mean error: 0.2895606458187103 Var error: 0.06673436611890793
+MCLSo with 1847 samples for MC part:
+Mean error: 1.9020813703536987 Var error: 3.1040472984313965
+MCLSo with 2111 samples for MC part:
+Mean error: 1.394624948501587 Var error: 0.9852473139762878
+MCLSo with 2375 samples for MC part:
+Mean error: 1.7857383489608765 Var error: 2.3403055667877197
+
+Legendre basis of degree < 31
+
+MCLSo with 1 samples for MC part:
+Mean error: 0.9335441589355469 Var error: 0.52347332239151
+MCLSo with 227 samples for MC part:
+Mean error: 0.9044615030288696 Var error: 0.4184924066066742
+MCLSo with 454 samples for MC part:
+Mean error: 0.87109375 Var error: 0.2536848485469818
+MCLSo with 680 samples for MC part:
+Mean error: 0.6501342058181763 Var error: 0.18993642926216125
+MCLSo with 907 samples for MC part:
+Mean error: 0.5078948736190796 Var error: 0.351109117269516
+MCLSo with 1133 samples for MC part:
+Mean error: 1.2808538675308228 Var error: 1.7249256372451782
+MCLSo with 1360 samples for MC part:
+Mean error: 2.3224895000457764 Var error: 2.613685131072998
+MCLSo with 1586 samples for MC part:
+Mean error: 0.7081238627433777 Var error: 0.4665304720401764
+MCLSo with 1813 samples for MC part:
+Mean error: 1.5970168113708496 Var error: 1.6277130842208862
+MCLSo with 2039 samples for MC part:
+Mean error: 0.9082034230232239 Var error: 0.6404340267181396
+
+Legendre basis of degree < 37
+
+MCLSo with 1 samples for MC part:
+Mean error: 1.3988960981369019 Var error: 1.2594245672225952
+MCLSo with 182 samples for MC part:
+Mean error: 0.8223232626914978 Var error: 0.15797929465770721
+MCLSo with 363 samples for MC part:
+Mean error: 0.3580176532268524 Var error: 0.0033170056995004416
+MCLSo with 544 samples for MC part:
+Mean error: 0.47115737199783325 Var error: 0.05709990859031677
+MCLSo with 725 samples for MC part:
+Mean error: 0.46849575638771057 Var error: 0.043589454144239426
+MCLSo with 907 samples for MC part:
+Mean error: 0.7955338358879089 Var error: 0.2154826670885086
+MCLSo with 1088 samples for MC part:
+Mean error: 0.4469132125377655 Var error: 0.1054404154419899
+MCLSo with 1269 samples for MC part:
+Mean error: 0.49347445368766785 Var error: 0.0397428497672081
+MCLSo with 1450 samples for MC part:
+Mean error: 0.6591499447822571 Var error: 0.3374197781085968
+MCLSo with 1631 samples for MC part:
+Mean error: 0.7465036511421204 Var error: 0.34616145491600037
+
+Legendre basis of degree < 42
+
+MCLSo with 1 samples for MC part:
+Mean error: 0.5332976579666138 Var error: 0.06987423449754715          
+MCLSo with 138 samples for MC part:
+Mean error: 0.3885124623775482 Var error: 0.003289750311523676        
+MCLSo with 275 samples for MC part:
+Mean error: 0.3618732988834381 Var error: 0.0030280365608632565       
+MCLSo with 413 samples for MC part:
+Mean error: 0.3956250250339508 Var error: 0.011877580545842648        
+MCLSo with 550 samples for MC part:
+Mean error: 0.4147454798221588 Var error: 0.023518862202763557        
+MCLSo with 687 samples for MC part:
+Mean error: 0.3644714951515198 Var error: 0.000544209498912096         
+MCLSo with 824 samples for MC part:
+Mean error: 0.441448837518692 Var error: 0.030956661328673363         
+MCLSo with 962 samples for MC part:
+Mean error: 0.3613624572753906 Var error: 0.004955279175192118        
+MCLSo with 1099 samples for MC part:
+Mean error: 0.40154892206192017 Var error: 0.005268107168376446       
+MCLSo with 1236 samples for MC part:
+Mean error: 0.408832311630249 Var error: 0.014354638755321503
+
+Legendre basis of degree < 48
+
+MCLSo with 1 samples for MC part:
+Mean error: 1.1561728715896606 Var error: 1.8345454931259155
+MCLSo with 78 samples for MC part:
+Mean error: 0.44304677844047546 Var error: 0.02037237212061882
+MCLSo with 155 samples for MC part:
+Mean error: 0.37227338552474976 Var error: 0.0013644855935126543
+MCLSo with 233 samples for MC part:
+Mean error: 0.39806410670280457 Var error: 0.015438294969499111
+MCLSo with 310 samples for MC part:
+Mean error: 0.41387316584587097 Var error: 0.008705778047442436
+MCLSo with 387 samples for MC part:
+Mean error: 0.34642860293388367 Var error: 0.0004670338239520788
+MCLSo with 464 samples for MC part:
+Mean error: 0.38361820578575134 Var error: 0.008596333675086498
+MCLSo with 542 samples for MC part:
+Mean error: 0.643656849861145 Var error: 0.2504245936870575
+MCLSo with 619 samples for MC part:
+Mean error: 0.37313494086265564 Var error: 0.003144671907648444
+MCLSo with 696 samples for MC part:
+Mean error: 0.4144650399684906 Var error: 0.00828514900058508
+
+Legendre basis of degree < 54
+
+MCLSo with 1 samples for MC part:
+Mean error: 0.40311509370803833 Var error: 0.0076398528181016445
+MCLSo with 10 samples for MC part:
+Mean error: 0.37979790568351746 Var error: 0.0007537008496001363
+MCLSo with 19 samples for MC part:
+Mean error: 0.43509092926979065 Var error: 0.00825404655188322
+MCLSo with 29 samples for MC part:
+Mean error: 0.553274393081665 Var error: 0.03889533504843712
+MCLSo with 38 samples for MC part:
+Mean error: 0.48844113945961 Var error: 0.10984253138303757
+MCLSo with 47 samples for MC part:
+Mean error: 0.42680031061172485 Var error: 0.012183568440377712
+MCLSo with 56 samples for MC part:
+Mean error: 0.35107821226119995 Var error: 0.0024008220061659813
+MCLSo with 66 samples for MC part:
+Mean error: 0.4301234781742096 Var error: 0.02262444607913494
+MCLSo with 75 samples for MC part:
+Mean error: 0.3450557291507721 Var error: 0.0007365721394307911
+MCLSo with 84 samples for MC part:
+Mean error: 0.43066856265068054 Var error: 0.040458451956510544
